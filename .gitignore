@@ -1,0 +1,10 @@
+# Configuración local y credenciales
+.env
+.env.*
+!.env.example
+
+# Datos y resultados locales
+/data/raw/
+/data/processed/
+/outputs/
+*.log
